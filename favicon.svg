@@ -1,1 +1,7 @@
-{"data":"PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNiIgZmlsbD0iIzBFMUExNyIvPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0LjQ4IDQuNDgpIHNjYWxlKDAuMDIzMDQpIj4KPHBhdGggZmlsbD0iI0Y0RjBFOCIgZD0iTTYyIDEwNSBIMjQ4IFY4OTUgSDYyIFogTTc1MiAxMDUgSDkzOCBWODk1IEg3NTIgWiBNNjIgMTA1IEgyNDggTDUwMCA1NjAgTDc1MiAxMDUgSDkzOCBMNTAwIDcwMCBaIi8+CjxyZWN0IHg9IjQwNSIgeT0iNzA1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE5MCIgZmlsbD0iIzM0QTM4NiIvPgo8L2c+Cjwvc3ZnPgo="}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+<rect width="32" height="32" rx="6" fill="#0E1A17"/>
+<g transform="translate(4.48 4.48) scale(0.02304)">
+<path fill="#F4F0E8" d="M62 105 H248 V895 H62 Z M752 105 H938 V895 H752 Z M62 105 H248 L500 560 L752 105 H938 L500 700 Z"/>
+<rect x="405" y="705" width="190" height="190" fill="#34A386"/>
+</g>
+</svg>
